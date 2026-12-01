@@ -28,7 +28,7 @@ jobs:
       - name: Build clinic list
         run: |
           python -m clinics.build --out out/clinics ${{ inputs.fsa && format('--fsa {0}', inputs.fsa) || '' }}
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: clinic-list
           path: out/clinics/
